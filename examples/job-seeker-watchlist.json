@@ -1,0 +1,12 @@
+{
+  "companies": [
+    "https://boards.greenhouse.io/stripe",
+    "https://jobs.ashbyhq.com/ramp",
+    "https://apply.workable.com/huggingface"
+  ],
+  "titleKeywords": ["designer", "design"],
+  "locations": ["London", "New York", "Remote"],
+  "postedWithinDays": 60,
+  "onlyNew": true,
+  "monitorName": "design-jobs-watchlist"
+}
