@@ -1,0 +1,8 @@
+{
+  "companies": [
+    "https://jobs.lever.co/zoox"
+  ],
+  "includeDescription": true,
+  "onlyNew": false,
+  "maxJobs": 500
+}
