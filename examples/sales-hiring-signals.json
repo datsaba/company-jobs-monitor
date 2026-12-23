@@ -1,0 +1,10 @@
+{
+  "companies": [
+    "https://jobs.ashbyhq.com/ramp",
+    "https://jobs.lever.co/zoox",
+    "https://boards.greenhouse.io/stripe"
+  ],
+  "titleKeywords": ["revenue operations", "sales operations", "sales enablement", "account executive"],
+  "onlyNew": true,
+  "monitorName": "sales-hiring-signals"
+}
