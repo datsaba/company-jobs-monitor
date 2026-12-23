@@ -1,0 +1,11 @@
+{
+  "companies": [
+    "https://apply.workable.com/huggingface",
+    "https://jobs.ashbyhq.com/ramp",
+    "https://boards.greenhouse.io/stripe"
+  ],
+  "departments": ["engineering"],
+  "excludeTitleKeywords": ["intern", "internship"],
+  "onlyNew": true,
+  "monitorName": "target-accounts-engineering"
+}
